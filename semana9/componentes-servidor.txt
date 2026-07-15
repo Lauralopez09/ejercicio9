@@ -1,0 +1,14 @@
+Sistema operativo
+Es el software principal que administra todos los recursos de hardware y software de una computadora. Actúa como el intermediario indispensable entre las aplicaciones del usuario y los componentes físicos del sistema, garantizando que todo funcione de manera coordinada.
+
+Node.js
+Es un entorno de ejecución para JavaScript que permite ejecutar este lenguaje de programación en el lado del servidor, fuera de un navegador web. Está diseñado para construir aplicaciones de red rápidas y escalables gracias a su arquitectura orientada a eventos.
+
+Aplicación server.js
+Es el archivo de código principal que sirve como punto de entrada para iniciar, configurar y ejecutar un servidor web. Contiene las reglas para escuchar las solicitudes entrantes de los usuarios, procesar la lógica de negocio y devolver las respuestas correspondientes.
+
+Puerto
+Es un canal o identificador numérico virtual que utiliza el sistema operativo para dirigir el tráfico de datos de red hacia un programa o servicio específico. Permite que múltiples aplicaciones compartan la misma conexión de red sin que sus datos se mezclen o interfieran.
+
+Logs
+Son registros automáticos que documentan de forma cronológica los eventos, errores, accesos y transacciones que ocurren en una aplicación o sistema. Son el recurso principal que utilizan los desarrolladores para monitorear el rendimiento y diagnosticar problemas cuando algo falla.
